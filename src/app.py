@@ -75,6 +75,12 @@ activities = {
         "max_participants": 12,
         "participants": ["charlotte@mergington.edu", "henry@mergington.edu"]
     }
+    "Javp Team": {
+        "description": "JAVP prueba de nuevo grupo de actividades",
+        "schedule": "Fridays, 6:00 PM - 6:15 PM",
+        "max_participants": 5,
+        "participants": ["javp01@mergington.edu", "javp02@mergington.edu"]
+    }
 }
 
 
